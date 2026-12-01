@@ -12,6 +12,9 @@ const nu = e('Nube')
 
 export const GLOSSARY: Entry[] = [
   // Git y GitHub
+  gh('GitHub', /\bgithub\b/i, 'La web donde se guardan y comparten proyectos de código usando Git. Permite colaborar, revisar cambios y automatizar tareas. Es de Microsoft.'),
+  gh('Git', /\bgit\b/i, 'El programa que lleva el control de versiones: registra cada cambio de tus archivos para poder ver el historial y volver atrás. GitHub es una web que usa Git.'),
+  gh('GitLab / Bitbucket', /\bgitlab\b|\bbitbucket\b/i, 'Alternativas a GitHub para alojar repositorios Git.'),
   gh('Repositorio', /\b(repositor(io|ios|y|ies)|repos?)\b/i, 'La carpeta del proyecto con todo su historial de cambios. Es como un archivador que recuerda cada versión de cada archivo.'),
   gh('Commit', /\bcommits?\b|\bcommitear\b/i, 'Una "foto" guardada de tus cambios con un mensaje que explica qué hiciste. Es un punto al que siempre puedes volver.'),
   gh('Branch (rama)', /\bbranch(es)?\b|\bramas?\b/i, 'Una línea de trabajo paralela. Permite probar cambios sin tocar la versión principal hasta que estén listos.'),
