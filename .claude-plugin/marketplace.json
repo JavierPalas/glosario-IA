@@ -1,5 +1,5 @@
 {
-  "name": "glosario-github",
+  "name": "glosario-ia",
   "owner": { "name": "JavierPalas" },
-  "plugins": [{ "name": "glosario-github", "source": "./" }]
+  "plugins": [{ "name": "glosario-ia", "source": "./" }]
 }
