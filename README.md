@@ -23,7 +23,13 @@ Desde una terminal:
 claude plugin install glosario-ia --marketplace JavierPalas/glosario-IA
 ```
 
-Responde `y` para añadir el marketplace y elige el ámbito de usuario para tenerlo en todas tus sesiones. Al ser un repositorio privado, tu equipo necesita credenciales de GitHub configuradas (`gh auth login` y `gh auth setup-git`).
+Responde `y` para añadir el marketplace y elige el ámbito de usuario para tenerlo en todas tus sesiones.
+
+En sesiones de Claude Code en la nube, añade al script de configuración del entorno:
+
+```
+claude plugin install glosario-ia --marketplace JavierPalas/glosario-IA --scope user || true
+```
 
 ## Uso
 
