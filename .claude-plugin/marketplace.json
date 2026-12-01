@@ -1,0 +1,5 @@
+{
+  "name": "glosario-github",
+  "owner": { "name": "JavierPalas" },
+  "plugins": [{ "name": "glosario-github", "source": "./" }]
+}

@@ -1,0 +1,1 @@
+{ "name": "glosario-github", "version": "0.1.0", "description": "Panel lateral que explica en lenguaje sencillo los términos de GitHub que aparecen en la conversación", "types": "./types/index.d.ts" }
